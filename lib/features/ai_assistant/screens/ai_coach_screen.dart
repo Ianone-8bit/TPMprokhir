@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../services/ai_services.dart';
+import '../services/ai_service.dart';
 import '../../minigame/screens/minigame_screen.dart';
 
 class AICoachScreen extends StatefulWidget {
